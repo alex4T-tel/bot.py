@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 python-telegram-bot
+=======
+python-telegram-bot
+>>>>>>> ca405a0a80d6890afb20eb978095280e10d6a029
 requests
